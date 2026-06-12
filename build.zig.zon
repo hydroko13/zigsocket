@@ -1,0 +1,7 @@
+.{
+    .name = .zigsocket,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.16.0",
+    .paths = .{"src/", "build.zig", "build.zig.zon"},
+    .fingerprint = 0xb6165d06b6977a65,
+}
